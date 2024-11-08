@@ -14,7 +14,7 @@
 iSpy envisions a future where personal data remains just that—**personal**. By developing user-friendly, high-security tools, iSpy aims to return data ownership to individuals, creating a safer digital environment where privacy is respected and data breaches are a thing of the past. The company is committed to transparency, ethical data use, and empowering users to protect themselves in an increasingly interconnected world.
 
 ## License
-This project is licensed under the [GNU General Public License v3.0 (GPL-3.0)](https://www.gnu.org/licenses/gpl-3.0.html).
+This project is licensed under the [GNU General Public License v3.0 (GPL-3.0)](https://github.com/Abdul-Safai/iSpy-Assignment-4/blob/main/LICENSE).
 
 ## Reasoning
 The **GNU General Public License v3.0 (GPL-3.0)** was selected for this project to align with **iSpy’s** focus on privacy, transparency, and open-source collaboration. By using this license, **iSpy** ensures that any modifications or derivative works of the software remain open-source, fostering community-driven improvements and guaranteeing that the software cannot be used in proprietary solutions without sharing improvements. The **GPL-3.0** license maximizes transparency and encourages collaboration while providing robust protections against patent issues, which is essential for a security-focused company like iSpy.
